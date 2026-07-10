@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#393939;
+}
+
+header{
+    background:#737373;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav button{
+    margin:5px;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:white;
+    color:#1976d2;
+    font-weight:bold;
+}
+
+nav button:hover{
+    background:#e3f2fd;
+}
+
+main{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    margin-top:30px;
+}
+
+.contenido{
+    background:rgb(81, 77, 77);
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+.oculto{
+    display:none;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 20px;
+    background:#1976d2;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+button:disabled{
+    background:gray;
+    cursor:not-allowed;
+}
+
+#resultadoEdad,
+#resultadoTemperatura{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:10px 0;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+.tarea-texto{
+    flex:1;
+    text-align:center;
+}
+
+.completada{
+    text-decoration:line-through;
+    color:gray;
+}
+
+@media(max-width:768px){
+
+    nav button{
+        width:100%;
+    }
+
+}
